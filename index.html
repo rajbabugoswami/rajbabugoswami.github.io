@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Babu Goswami | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css" integrity="sha512-pVCM5+SN2+qwj36KonHToF2p1oIvoU3bsqxphdOIWMYmgr4ZqD3t5DjKvvetKhXGc/ZG5REYTT6ltKfExEei/Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<header class="top-nav">
+  <div class="top-nav-inner">
+    <h2>Portfolio</h2>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<main class="main-content">
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <h3>Hello It's Me</h3>
+    <h1>Raj Babu Goswami</h1>
+    <h3 id="typing">Web Developer | Programmer | Student</h3>
+    <p>Creating modern, interactive, and responsive web applications.</p>
+    <div class="hero-buttons">
+      <a href="RajBabu_Resume.pdf" download class="btn">Download Resume</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="profile.png" alt="Raj Babu" class="profile-img">
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section-card">
+  <div class="about-grid">
+    <div class="about-image">
+      <img src="profile.png" alt="Raj Babu profile image">
+    </div>
+    <div class="about-details">
+      <h2>About Me</h2>
+      <p>I am a B.Tech Computer Science student with a passion for web development and emerging technologies. I specialize in creating modern, responsive web applications using cutting-edge technologies. My journey involves mastering full-stack development, from frontend frameworks to backend architectures, while staying updated with the latest industry trends.</p>
+    </div>
+  </div>
+  <h3>Skills</h3>
+  <div class="skills-icons">
+    <div class="skill">
+      <i class="bx bxl-html5" style="font-size: 60px; color: #e34f26;"></i>
+      <span>HTML5</span>
+    </div>
+    <div class="skill">
+      <i class="bx bxl-css3" style="font-size: 60px; color: #1572b6;"></i>
+      <span>CSS3</span>
+    </div>
+    <div class="skill">
+      <i class="bx bxl-javascript" style="font-size: 60px; color: #f7df1e;"></i>
+      <span>JavaScript</span>
+    </div>
+    <div class="skill">
+      <i class="bx bxl-python" style="font-size: 60px; color: #3776ab;"></i>
+      <span>Python</span>
+    </div>
+    <div class="skill">
+      <i class="bx bxl-java" style="font-size: 60px; color: #ed8b00;"></i>
+      <span>Java</span>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Projects -->
+<section id="projects" class="section-card">
+  <h2>Featured Projects</h2>
+  <div class="projects-grid">
+    <article class="project-card">
+      <img src="amazonclone.png" alt="Amazon Clone Website">
+      <div class="project-info">
+        <h3>Amazon Clone Website</h3>
+        <p>Responsive e-commerce website with product listing, cart, and checkout functionality.</p>
+        <a class="btn" href="https://rajbabugoswami.github.io/Amazon-Clone/" target="_blank">View Live</a>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="portfolio.jpeg" alt="Portfolio Website">
+      <div class="project-info">
+        <h3>Portfolio Website</h3>
+        <p>Modern portfolio UI with dark mode and animations.</p>
+        <a class="btn" href="https://rajbabugoswami.github.io" target="_blank">View Live</a>
+      </div>
+    </article>
+    <article class="project-card">
+      <img src="opennotes.png" alt="OpenNotes Website">
+      <div class="project-info">
+        <h3>OpenNotes Website</h3>
+        <p>Simple note-taking app with real-time synchronization.</p>
+        <a class="btn" href="https://rajbabugoswami.github.io/Open-Notes/" target="_blank">View Live</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="certifications-grid">
+    <div class="certification-item">
+      <img src="certificate1.jpg" alt="Web Development Certificate">
+      <h4>Genrative AI</h4>
+      <p>Advanced AI Model Development & Implementation</p>
+    </div>
+    <div class="certification-item">
+      <img src="certificate2.jpg" alt="JavaScript Certificate">
+      <h4>Web Development</h4>
+      <p>Full Stack Web Development & Responsive Design</p>
+    </div>
+    <div class="certification-item">
+      <img src="certificate3.jpg" alt="Python Certificate">
+      <h4>Data Science With Python</h4>
+      <p>Machine Learning & Data Analysis Specialist</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Project Modal -->
+<div id="projectModal" class="modal" role="dialog" aria-labelledby="modalTitle">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">&times;</button>
+    <h3 id="modalTitle">Project Details</h3>
+    <p id="modalTech"></p>
+    <p id="modalDesc"></p>
+    <a id="modalLink" href="#" target="_blank" class="btn">View Project</a>
+  </div>
+</div>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-container">
+    <div class="contact-form">
+      <h3>Send Message</h3>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject (Optional)">
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <h3>Get In Touch</h3>
+      <div class="contact-details">
+        <div class="contact-item">
+          <i class="bx bx-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            rajbabugoswami43@gmail.com
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="bx bx-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            +91 9565944278
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="bx bx-map"></i>
+          <div>
+            <strong>Location</strong>
+            Gonda, India
+          </div>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/rajbabugoswami" target="_blank"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com/in/raj-babu-goswami-72b829322/" target="_blank"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://www.instagram.com/raj_babu_043?utm_source=qr&igsh=MXBpajNzaDg2am54aQ==" target="_blank"><i class="bx bxl-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main> 
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Raj Babu Goswami. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
